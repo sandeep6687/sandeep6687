@@ -1,6 +1,7 @@
 {
   "name": "sandeep6687 Profile README",
   "install": "npm ci --prefix .cursor/preview",
+  "start": "bash .cursor/scripts/start.sh",
   "terminals": [
     {
       "name": "readme-preview",
