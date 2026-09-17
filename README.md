@@ -1,7 +1,7 @@
 ﻿<div align="center">
 
 # Hi, I'm Sandeep Gonnabattula 👋
-### AI Systems Engineer & SRE Specialist | Autonomous Agent Architect
+### AI Systems & Backend Engineer   | Autonomous Agent Architect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-gonnabattula/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gonnabattula19@gmail.com)
